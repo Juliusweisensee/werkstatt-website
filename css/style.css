@@ -1,0 +1,84 @@
+
+/* Allgemeines Design */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f0e8;
+    color: #333333;
+}
+
+/* Kopfbereich */
+header {
+    background-color: #654321;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+.logo {
+    width: auto
+}
+
+/* Navigation */
+nav {
+    background-color: #333333;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    display: inline-block;
+    padding: 10px;
+}
+
+nav a:hover {
+    background-color: #8b6343;
+}
+
+/* Hauptbereich */
+main {
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+}
+
+section {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+h2 {
+    color: #654321;
+}
+
+.werkstatt {
+    width: 100%;
+    border-radius: 8px;
+}
+
+a {
+    color: #654321;
+}
+
+/* Fußbereich */
+footer {
+    background-color: #333333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer a {
+    color: white;
+}
+
+/* Darstellung auf dem Smartphone */
+@media (max-width: 600px) {
+    nav a {
+        display: block;
+    }
+}
